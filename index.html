@@ -16,7 +16,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="home" data-root="">
@@ -37,97 +37,119 @@
 </header>
 
 <main id="main">
+  <!-- HERO -->
   <section class="hero" aria-labelledby="hero-h">
+    <div class="drift" aria-hidden="true">
+      <span class="bfly d1" data-bf></span><span class="bfly d2" data-bf></span><span class="bfly d3" data-bf></span>
+    </div>
     <div class="wrap hero-grid">
       <div>
-        <p class="meta"><span>12–13 December 2026 · Thrissur, Keralam</span><span class="countdown" id="countdown" aria-live="polite"></span></p>
+        <p class="kicker">12–13 December 2026 · Thrissur, Keralam, India</p>
+        <p class="countdown" id="countdown" aria-live="polite"></p>
         <h1 class="wordmark" id="hero-h"><b class="g">Bio</b>Commons <span class="yr">2026</span></h1>
         <p class="tagline">Observing Nature Together, Building Knowledge for All.</p>
         <p class="with-inat"><img src="assets/inat-keralam.png" alt="iNat Keralam" width="70" height="38">with the iNaturalist Kerala Community Meetup 2026</p>
         <div class="actions">
           <a class="btn" href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">Register</a>
-          <a class="btn btn-ghost" href="2026/">Programme and details</a>
+          <a class="btn btn-ghost" href="2026/">More information</a>
         </div>
       </div>
-      <div class="hero-art"><img src="assets/butterfly.svg" alt="" width="520" height="386"></div>
+      <div class="hero-art">
+        <div class="hover-float"><span class="bfly" data-bf></span></div>
+      </div>
     </div>
+    <div class="hero-mesh" aria-hidden="true"></div>
   </section>
   <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
 
+  <!-- TEASER -->
   <section class="section dark" aria-labelledby="teaser-h">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">Teaser</p>
         <h2 id="teaser-h">See you in Thrissur</h2>
         <p class="lede">A first look at the iNaturalist Kerala Community Meetup and BioCommons 2026.</p>
       </div>
-      <div class="video">
+      <div class="video reveal">
         <iframe src="https://www.youtube-nocookie.com/embed/qR_SbvthBYo?rel=0" title="Teaser: iNaturalist Kerala Community Meetup and BioCommons 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
+      <p style="margin:14px 0 0;font-size:14px"><a href="https://youtu.be/qR_SbvthBYo" target="_blank" rel="noopener" style="color:#8FD3AE">Watch on YouTube</a></p>
     </div>
   </section>
 
+  <!-- ROAD TO THRISSUR -->
   <section class="section" aria-labelledby="road-h">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">iNaturalist Kerala meetups 2026</p>
         <h2 id="road-h">The road to Thrissur</h2>
-        <p class="lede">Four district meetups in November brought iNaturalist users together across Keralam for talks, nature walks and bioblitzes. They lead to the state meetup at BioCommons 2026.</p>
+        <p class="lede">Four district meetups in November brought iNaturalist users together across Keralam: talks, nature walks and bioblitzes. They lead to the state meetup at BioCommons 2026.</p>
       </div>
       <ol class="road" id="road" aria-label="Meetups in date order"></ol>
-      <a class="btn btn-ghost" href="meetups/">Meetups archive: map, photos and posters</a>
+      <div class="actions" style="margin-top:28px">
+        <a class="btn btn-green" href="meetups/">Meetups archive: map, photos and posters</a>
+      </div>
     </div>
   </section>
 
+  <!-- ABOUT -->
   <section class="section alt" id="about" aria-labelledby="about-h">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">About BioCommons</p>
         <h2 id="about-h">Beyond data collection, towards a shared commons</h2>
         <p class="lede">BioCommons is a conference on citizen science, open science and biodiversity monitoring. It brings together citizen scientists, researchers, students, Wikimedians, technologists, conservation practitioners and institutions to look at what keeps biodiversity knowledge growing: community stewardship, open data platforms, and knowledge built by and for the public.</p>
       </div>
-      <div class="cols-3">
-        <div><h3>Observe together</h3><p>Nature walks, bioblitzes and night programmes where everyone records what they see.</p></div>
-        <div><h3>Share openly</h3><p>Observations, photos and knowledge flow into iNaturalist, GBIF, Wikipedia, Wikidata and Wikimedia Commons.</p></div>
-        <div><h3>Build for all</h3><p>Talks, workshops and a hackathon on tools that make biodiversity monitoring open and accessible.</p></div>
+      <div class="grid-3">
+        <div class="card reveal"><div class="ico g1" aria-hidden="true">1</div><h3>Observe together</h3><p>Nature walks, bioblitzes and night programmes where everyone records what they see.</p></div>
+        <div class="card reveal"><div class="ico b1" aria-hidden="true">2</div><h3>Share openly</h3><p>Observations, photos and knowledge flow into iNaturalist, GBIF, Wikipedia, Wikidata and Wikimedia Commons.</p></div>
+        <div class="card reveal"><div class="ico r1" aria-hidden="true">3</div><h3>Build for all</h3><p>Talks, workshops and a hackathon on tools that make biodiversity monitoring open and accessible.</p></div>
       </div>
     </div>
   </section>
 
+  <!-- EDITIONS -->
   <section class="section" id="events" aria-labelledby="events-h">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <p class="kicker">Events</p>
         <h2 id="events-h">BioCommons editions</h2>
       </div>
       <ol class="editions">
-        <li class="edition">
+        <li class="edition reveal">
           <div class="yr">2026</div>
           <div><h3>BioCommons 2026 · iNaturalist Kerala Community Meetup</h3><p>12–13 December 2026 · College of Forestry, Kerala Agricultural University, Vellanikkara, Thrissur, Keralam, India</p></div>
-          <div class="actions"><a class="btn btn-sm" href="2026/">Details</a><a class="btn btn-sm btn-ghost" href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">Register</a></div>
+          <div class="actions"><a class="btn btn-sm" href="2026/">More information</a><a class="btn btn-sm btn-ghost" href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">Register</a></div>
+        </li>
+        <li class="edition future reveal">
+          <div class="yr">20··</div>
+          <div><h3>Future Editions</h3><p>Future BioCommons editions will appear here.</p></div>
+          <div></div>
         </li>
       </ol>
     </div>
   </section>
 
+  <!-- ORGANISERS -->
   <section class="section alt" aria-labelledby="org-h">
     <div class="wrap">
-      <div class="section-head center">
-        <h2 id="org-h">Organisers</h2>
+      <div class="section-head reveal" style="text-align:center">
+        <p class="kicker">Organised by</p>
+        <h2 id="org-h" style="font-size:clamp(26px,3.4vw,36px)">Four organisers, one commons</h2>
       </div>
-      <div class="org-strip">
-        <a class="org-strip-item" href="https://www.sahya.org.in/" target="_blank" rel="noopener"><span class="logo"><img class="wide" src="assets/organisers/sahya-digital-conservation-foundation.svg" alt="" width="128" height="80"></span>Sahya Digital Conservation Foundation</a>
-        <a class="org-strip-item" href="https://forestry.kau.in/" target="_blank" rel="noopener"><span class="logo"><img src="assets/organisers/kau-college-of-forestry.png" alt="" width="42" height="64"></span>College of Forestry, Kerala Agricultural University</a>
-        <a class="org-strip-item" href="https://meta.wikimedia.org/wiki/Wikimedia_Biodiversity_Taskforce" target="_blank" rel="noopener"><span class="logo"><img src="assets/organisers/wikimedia-biodiversity-taskforce.png" alt="" width="68" height="64"></span>Wikimedia Biodiversity Taskforce</a>
-        <a class="org-strip-item" href="meetups/"><span class="logo"><img src="assets/inat-keralam.png" alt="" width="118" height="64"></span>iNaturalist Kerala Community</a>
+      <div class="org-strip reveal">
+        <a href="https://www.sahya.org.in/" target="_blank" rel="noopener"><img class="sahya" src="assets/organisers/sahya-digital-conservation-foundation.svg" alt="Sahya Digital Conservation Foundation" width="140" height="88"></a>
+        <a href="https://forestry.kau.in/" target="_blank" rel="noopener"><img src="assets/organisers/kau-college-of-forestry.png" alt="" width="34" height="52">College of Forestry,<br>Kerala Agricultural University</a>
+        <a href="https://meta.wikimedia.org/wiki/Wikimedia_Biodiversity_Taskforce" target="_blank" rel="noopener"><img src="assets/organisers/wikimedia-biodiversity-taskforce.png" alt="" width="55" height="52">Wikimedia Biodiversity<br>Taskforce</a>
+        <span><img src="assets/inat-keralam.png" alt="" width="96" height="52">iNaturalist Kerala<br>Community</span>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="cta-h">
+  <section class="section" aria-label="Register">
     <div class="wrap">
-      <div class="cta">
-        <div><h2 id="cta-h">Join us in Thrissur</h2><p>12–13 December 2026 · College of Forestry, Kerala Agricultural University, Vellanikkara, Thrissur, Keralam, India</p></div>
+      <div class="cta reveal">
+        <div><h2>Join us in Thrissur</h2><p>12–13 December 2026 · College of Forestry, Kerala Agricultural University, Vellanikkara, Thrissur, Keralam, India</p></div>
         <div class="actions"><a class="btn btn-light" href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">Register now</a></div>
       </div>
     </div>
@@ -137,8 +159,8 @@
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div><div class="foot-brand">BioCommons</div><p>Observing Nature Together, Building Knowledge for All.</p></div>
-      <div><h4>Pages</h4><ul><li><a href="2026/">BioCommons 2026</a></li><li><a href="2026/#programme">Draft programme</a></li><li><a href="meetups/">iNaturalist meetups archive</a></li><li><a href="https://meta.wikimedia.org/wiki/Event:BioCommons_2026" target="_blank" rel="noopener">Meta-Wiki page</a></li></ul></div>
+      <div><div class="foot-brand">BioCommons</div><p style="margin:0">Observing Nature Together, Building Knowledge for All.</p></div>
+      <div><h4>Pages</h4><ul><li><a href="2026/">BioCommons 2026</a></li><li><a href="2026/#programme">Programme</a></li><li><a href="meetups/">iNaturalist meetups archive</a></li><li><a href="https://meta.wikimedia.org/wiki/Event:BioCommons_2026" target="_blank" rel="noopener">Meta-Wiki page</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="mailto:biocommons26@gmail.com">biocommons26@gmail.com</a></li><li><a href="https://www.instagram.com/biocommons/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/people/Bio-Commons/61597210774556/" target="_blank" rel="noopener">Facebook</a></li><li>#BioCommons2026</li></ul></div>
     </div>
     <div class="foot-credits">
