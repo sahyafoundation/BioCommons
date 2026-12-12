@@ -3,34 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BioCommons · Citizen science, open science and biodiversity monitoring</title>
-<meta name="description" content="BioCommons is a collaborative conference series on citizen science, open science and biodiversity monitoring. BioCommons 2026 with the iNaturalist Kerala Community Meetup: 12–13 December 2026, College of Forestry, Kerala Agricultural University, Thrissur.">
+<title>BioCommons 2026 · iNaturalist Kerala Community Meetup · 12–13 December 2026, Thrissur</title>
+<meta name="description" content="BioCommons 2026 with the iNaturalist Kerala Community Meetup: talks, panel discussion, Wikimedia workshop, night programme, Campus BioBlitz and hackathon. 12–13 December 2026, College of Forestry, Kerala Agricultural University, Thrissur.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="BioCommons · Observing Nature Together, Building Knowledge for All.">
-<meta property="og:description" content="BioCommons 2026 with the iNaturalist Kerala Community Meetup. 12–13 December 2026, Thrissur.">
+<meta property="og:title" content="BioCommons 2026 · iNaturalist Kerala Community Meetup">
+<meta property="og:description" content="12–13 December 2026 · College of Forestry, Kerala Agricultural University, Thrissur.">
 <meta property="og:image" content="https://biocommons.in/assets/og-image.png">
-<meta property="og:url" content="https://biocommons.in/">
-<link rel="canonical" href="https://biocommons.in/">
+<meta property="og:url" content="https://biocommons.in/2026/">
+<link rel="canonical" href="https://biocommons.in/2026/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#006598">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="../css/style.css">
 </head>
-<body class="home" data-root="">
+<body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="./" aria-label="BioCommons home"><img src="assets/favicon.svg" alt="" width="38" height="28"><span><b class="g">Bio</b>Commons</span></a>
+    <a class="brand" href="../" aria-label="BioCommons home"><img src="../assets/favicon.svg" alt="" width="38" height="28"><span><b class="g">Bio</b>Commons</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="menu" aria-label="Main">
-      <a href="./" aria-current="page">Home</a>
-      <a href="2026/">BioCommons 2026</a>
-      <a href="2026/#programme">Programme</a>
-      <a href="meetups/">iNat Meetups</a>
+      <a href="../">Home</a>
+      <a href="./" aria-current="page">BioCommons 2026</a>
+      <a href="#programme">Programme</a>
+      <a href="../meetups/">iNat Meetups</a>
       <a class="btn btn-sm" href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">Register</a>
     </nav>
   </div>
@@ -38,119 +39,268 @@
 
 <main id="main">
   <!-- HERO -->
-  <section class="hero" aria-labelledby="hero-h">
-    <div class="drift" aria-hidden="true">
-      <span class="bfly d1" data-bf></span><span class="bfly d2" data-bf></span><span class="bfly d3" data-bf></span>
-    </div>
+  <section class="hero" style="min-height:auto;padding-bottom:56px" aria-labelledby="hero-h">
+    <div class="drift" aria-hidden="true"><span class="bfly d1" data-bf></span><span class="bfly d3" data-bf></span></div>
     <div class="wrap hero-grid">
       <div>
-        <p class="kicker">12–13 December 2026 · Thrissur, Keralam, India</p>
+        <p class="kicker">Conference · 12–13 December 2026</p>
         <p class="countdown" id="countdown" aria-live="polite"></p>
         <h1 class="wordmark" id="hero-h"><b class="g">Bio</b>Commons <span class="yr">2026</span></h1>
         <p class="tagline">Observing Nature Together, Building Knowledge for All.</p>
-        <p class="with-inat"><img src="assets/inat-keralam.png" alt="iNat Keralam" width="70" height="38">with the iNaturalist Kerala Community Meetup 2026</p>
+        <p class="with-inat"><img src="../assets/inat-keralam.png" alt="iNat Keralam" width="70" height="38">with the iNaturalist Kerala Community Meetup 2026</p>
+        <div class="facts">
+          <div class="fact"><div class="k">When</div><div class="v">Sat 12 – Sun 13 December 2026</div></div>
+          <div class="fact"><div class="k">Where</div><div class="v">College of Forestry, KAU, Vellanikkara, Thrissur, Keralam, India</div></div>
+        </div>
         <div class="actions">
           <a class="btn" href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">Register</a>
-          <a class="btn btn-ghost" href="2026/">More information</a>
+          <a class="btn btn-ghost" href="#programme">Programme</a>
         </div>
       </div>
-      <div class="hero-art">
-        <div class="hover-float"><span class="bfly" data-bf></span></div>
-      </div>
+      <div class="hero-art"><div class="hover-float"><span class="bfly" data-bf></span></div></div>
     </div>
-    <div class="hero-mesh" aria-hidden="true"></div>
   </section>
   <div class="stripe" aria-hidden="true"><i></i><i></i><i></i></div>
 
-  <!-- TEASER -->
-  <section class="section dark" aria-labelledby="teaser-h">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="kicker">Teaser</p>
-        <h2 id="teaser-h">See you in Thrissur</h2>
-        <p class="lede">A first look at the iNaturalist Kerala Community Meetup and BioCommons 2026.</p>
-      </div>
-      <div class="video reveal">
-        <iframe src="https://www.youtube-nocookie.com/embed/qR_SbvthBYo?rel=0" title="Teaser: iNaturalist Kerala Community Meetup and BioCommons 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <p style="margin:14px 0 0;font-size:14px"><a href="https://youtu.be/qR_SbvthBYo" target="_blank" rel="noopener" style="color:#8FD3AE">Watch on YouTube</a></p>
-    </div>
-  </section>
-
-  <!-- ROAD TO THRISSUR -->
-  <section class="section" aria-labelledby="road-h">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="kicker">iNaturalist Kerala meetups 2026</p>
-        <h2 id="road-h">The road to Thrissur</h2>
-        <p class="lede">Four district meetups in November brought iNaturalist users together across Keralam: talks, nature walks and bioblitzes. They lead to the state meetup at BioCommons 2026.</p>
-      </div>
-      <ol class="road" id="road" aria-label="Meetups in date order"></ol>
-      <div class="actions" style="margin-top:28px">
-        <a class="btn btn-green" href="meetups/">Meetups archive: map, photos and posters</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
+  <!-- ABOUT + TEASER -->
   <section class="section alt" id="about" aria-labelledby="about-h">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="kicker">About BioCommons</p>
-        <h2 id="about-h">Beyond data collection, towards a shared commons</h2>
-        <p class="lede">BioCommons is a conference on citizen science, open science and biodiversity monitoring. It brings together citizen scientists, researchers, students, Wikimedians, technologists, conservation practitioners and institutions to look at what keeps biodiversity knowledge growing: community stewardship, open data platforms, and knowledge built by and for the public.</p>
+    <div class="wrap grid-2" style="gap:40px;align-items:center">
+      <div class="reveal">
+        <p class="kicker">About</p>
+        <h2 id="about-h">Citizen science, open science and biodiversity monitoring</h2>
+        <p class="lede" style="font-size:18px">BioCommons 2026 brings together citizen scientists, researchers, students, Wikimedians, technologists, conservation practitioners and institutions. Together we look beyond data collection, towards the platforms, open data and community networks that keep biodiversity knowledge growing, shared, and built by and for the public.</p>
+        <p class="lede" style="font-size:18px;margin-bottom:0">This year it hosts the state-level <b>iNaturalist Kerala Community Meetup</b>, after four district meetups in <a href="../meetups/">Kozhikode, Kottayam, Kannur and Kasaragod</a>.</p>
       </div>
-      <div class="grid-3">
-        <div class="card reveal"><div class="ico g1" aria-hidden="true">1</div><h3>Observe together</h3><p>Nature walks, bioblitzes and night programmes where everyone records what they see.</p></div>
-        <div class="card reveal"><div class="ico b1" aria-hidden="true">2</div><h3>Share openly</h3><p>Observations, photos and knowledge flow into iNaturalist, GBIF, Wikipedia, Wikidata and Wikimedia Commons.</p></div>
-        <div class="card reveal"><div class="ico r1" aria-hidden="true">3</div><h3>Build for all</h3><p>Talks, workshops and a hackathon on tools that make biodiversity monitoring open and accessible.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDITIONS -->
-  <section class="section" id="events" aria-labelledby="events-h">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="kicker">Events</p>
-        <h2 id="events-h">BioCommons editions</h2>
-      </div>
-      <ol class="editions">
-        <li class="edition reveal">
-          <div class="yr">2026</div>
-          <div><h3>BioCommons 2026 · iNaturalist Kerala Community Meetup</h3><p>12–13 December 2026 · College of Forestry, Kerala Agricultural University, Vellanikkara, Thrissur, Keralam, India</p></div>
-          <div class="actions"><a class="btn btn-sm" href="2026/">More information</a><a class="btn btn-sm btn-ghost" href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">Register</a></div>
-        </li>
-        <li class="edition future reveal">
-          <div class="yr">20··</div>
-          <div><h3>Future Editions</h3><p>Future BioCommons editions will appear here.</p></div>
-          <div></div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ORGANISERS -->
-  <section class="section alt" aria-labelledby="org-h">
-    <div class="wrap">
-      <div class="section-head reveal" style="text-align:center">
-        <p class="kicker">Organised by</p>
-        <h2 id="org-h" style="font-size:clamp(26px,3.4vw,36px)">Four organisers, one commons</h2>
-      </div>
-      <div class="org-strip reveal">
-        <a href="https://www.sahya.org.in/" target="_blank" rel="noopener"><img class="sahya" src="assets/organisers/sahya-digital-conservation-foundation.svg" alt="Sahya Digital Conservation Foundation" width="140" height="88"></a>
-        <a href="https://forestry.kau.in/" target="_blank" rel="noopener"><img src="assets/organisers/kau-college-of-forestry.png" alt="" width="34" height="52">College of Forestry,<br>Kerala Agricultural University</a>
-        <a href="https://meta.wikimedia.org/wiki/Wikimedia_Biodiversity_Taskforce" target="_blank" rel="noopener"><img src="assets/organisers/wikimedia-biodiversity-taskforce.png" alt="" width="55" height="52">Wikimedia Biodiversity<br>Taskforce</a>
-        <span><img src="assets/inat-keralam.png" alt="" width="96" height="52">iNaturalist Kerala<br>Community</span>
+      <div class="reveal">
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/qR_SbvthBYo?rel=0" title="Teaser: iNaturalist Kerala Community Meetup and BioCommons 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
       </div>
     </div>
   </section>
 
-  <section class="section" aria-label="Register">
+  <!-- WHAT'S ON -->
+  <section class="section" aria-labelledby="on-h">
     <div class="wrap">
-      <div class="cta reveal">
-        <div><h2>Join us in Thrissur</h2><p>12–13 December 2026 · College of Forestry, Kerala Agricultural University, Vellanikkara, Thrissur, Keralam, India</p></div>
-        <div class="actions"><a class="btn btn-light" href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">Register now</a></div>
+      <div class="section-head reveal"><p class="kicker">What's on</p><h2 id="on-h">Two days in the field and the commons</h2></div>
+      <div class="grid-cards">
+        <div class="card reveal"><div class="ico b1" aria-hidden="true">T</div><h3>Talks &amp; panel</h3><p>Citizen science, biodiversity data and open knowledge, and a panel discussion on biodiversity monitoring.</p></div>
+        <div class="card reveal"><div class="ico g1" aria-hidden="true">i</div><h3>iNaturalist Kerala Meetup</h3><p>Observers and identifiers from across Keralam meet, share and plan what comes next.</p></div>
+        <div class="card reveal"><div class="ico r1" aria-hidden="true">W</div><h3>Wikimedia workshop</h3><p>Hands-on with Wikipedia, Wikidata and Wikimedia Commons for biodiversity.</p></div>
+        <div class="card reveal"><div class="ico k1" aria-hidden="true">☾</div><h3>Sky Watch</h3><p>A night sky watch on campus, weather permitting.</p></div>
+        <div class="card reveal"><div class="ico g1" aria-hidden="true">F</div><h3>Herping and Night Birding</h3><p>A night walk to look for amphibians, reptiles and night birds, weather permitting.</p></div>
+        <div class="card reveal"><div class="ico g1" aria-hidden="true">B</div><h3>Backyard BioBlitz, Campus Biodiversity Register</h3><p>Record the life of the Vellanikkara campus together, and learn how a biodiversity register is made.</p></div>
+        <div class="card reveal"><div class="ico b1" aria-hidden="true">H</div><h3>Hackathon</h3><p>Ideas and tools for accessible, open biodiversity monitoring.</p></div>
+        <div class="card reveal"><div class="ico r1" aria-hidden="true">N</div><h3>Natural History and Biodiversity Heritage</h3><p>Hortus Malabaricus and an environmental information archive of Keralam's natural history.</p></div>
+        <div class="card reveal"><div class="ico k1" aria-hidden="true">A</div><h3>Bird Monitoring</h3><p>Bird monitoring through citizen science, and using iNaturalist observation fields and projects.</p></div>
+        <div class="card reveal"><div class="ico r1" aria-hidden="true">D</div><h3>Digital Herbarium</h3><p>Open-access herbaria in Kerala, with lessons from the STC Digital Herbarium.</p></div>
+        <div class="card reveal"><div class="ico g1" aria-hidden="true">C</div><h3>Citizen Science</h3><p>Micro biodiversity, Zooniverse projects and how communities do science together.</p></div>
+        <div class="card reveal"><div class="ico b1" aria-hidden="true">≈</div><h3>Climate Change &amp; Weather Monitoring</h3><p>Building flood and drought resilience on the Chalakudypuzha with stakeholder participation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMME -->
+  <section class="section alt" id="programme" aria-labelledby="prog-h">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">Programme</p><h2 id="prog-h">Programme</h2></div>
+      <p class="draft-note reveal"><span aria-hidden="true">✎</span><span><b>Updated 11 December 2026.</b> Times are in IST (UTC+05:30) and may shift slightly on the day.</span></p>
+      <div class="prog-days">
+        <article class="day reveal" aria-labelledby="d1">
+          <h3 class="day-h" id="d1">Day 1 <small>Saturday, 12 December</small></h3>
+          <div class="blk"><div class="blk-k">Opening session</div><ul>
+            <li><span class="tm">10:00</span><div class="t">Welcome</div><div class="s"><span class="nm">Dr. Malik Fasil Madala</span><br>Assistant Professor, Department of Wildlife Science, College of Forestry, Kerala Agricultural University</div></li>
+            <li><span class="tm">10:05</span><div class="t">About BioCommons</div><div class="s"><span class="nm">Manoj Karingamadathil</span><br>Coordinator – BioCommons &amp; Sahya Digital Conservation Foundation</div></li>
+            <li><span class="tm">10:10</span><div class="t">Bird Monitoring through Citizen Science</div><div class="s"><span class="nm">Dr. P. O. Nameer</span><br>Dean of Faculty (Forestry), College of Forestry, Kerala Agricultural University</div></li>
+            <li><span class="tm">10:30</span><div class="t">Citizen Science and Biodiversity Governance in India: From Observation to Action</div><div class="s"><span class="nm">Dr. A. V. Santhoshkumar</span><br>Professor and Head, Department of Forest Biology &amp; Tree Improvement, College of Forestry, Kerala Agricultural University<br>Member of Board, Kerala State Biodiversity Board</div></li>
+            <li><span class="tm">10:50</span><div class="t">Science of the Masses: From Caste Enclaves to Open Commons</div><div class="s"><span class="nm">Dr. T. V. Sajeev</span><br>Chief Scientist, Kerala Forest Research Institute (KFRI)</div></li>
+          </ul></div>
+          <div class="blk lunch"><span class="tm">11:10</span> Tea break</div>
+          <div class="blk"><div class="blk-k">Talks</div><ul>
+            <li><span class="tm">11:20</span><div class="t">Talk · <span class="tbc">topic to be announced</span></div><div class="s"><span class="nm">Dr. A. Bijukumar</span><br>Vice Chancellor, Kerala University of Fisheries and Ocean Studies (KUFOS), Kochi</div></li>
+            <li><span class="tm">11:40</span><div class="t">Micro Biodiversity through Citizen Science</div><div class="s"><span class="nm">Indrajith K S</span><br>Research Assistant, Curiefy Research Centre · Micro Cosmos Kerala</div></li>
+            <li><span class="tm">11:55</span><div class="t">Chalakudypuzha: Developing Flood and Drought Resilience with Stakeholder Participation</div><div class="s"><span class="nm">S. P. Ravi</span><br>Chalakkudy Puzha Samrakshana Samithi</div></li>
+            <li><span class="tm">12:10</span><div class="t">Vayalada BioBlitz – Panangad Grama Panchayat Biodiversity Register Experiences</div><div class="s"><span class="nm">Jaisen Nedumpala</span><br>Secretary, Biodiversity Management Committee, Panangad Grama Panchayat</div></li>
+            <li><span class="tm">12:20</span><div class="t">iNaturalist Observation Field and Projects</div><div class="s"><span class="nm">Alen Alex P</span><br>Pathanamthitta Birders &amp; Nature Conservation Foundation</div></li>
+            <li><span class="tm">12:30</span><div class="t">An Introduction to Hortus Malabaricus</div><div class="s"><span class="nm">Dr Niya Sivan Randeep</span><br>BAMS, MD (Ay), Research Scientist, R&amp;D, Akay Natural Ingredients Pvt Ltd, Aluva</div></li>
+            <li><span class="tm">12:45</span><div class="t">Biodiversity Heritage and Natural History – Environmental Archive</div><div class="s"><span class="nm">Dr. C. P. Shaji &amp; Manoj K</span></div></li>
+          </ul></div>
+          <div class="blk lunch"><span class="tm">13:00</span> Lunch break</div>
+          <div class="blk"><div class="blk-k">Afternoon</div><ul>
+            <li><span class="tm">14:00</span><div class="t">Fish, Wetlands, and Climate: A Fight for Survival</div><div class="s"><span class="nm">Dr. C. P. Shaji</span><br>Associate Director, KUFOS Knowledge Centre, Chavakkad<br>Conservation Biologist; former Principal Scientific Officer, Kerala State Biodiversity Board</div></li>
+          </ul></div>
+          <div class="blk inat"><div class="blk-k">14:15 · iNaturalist Kerala Community Meetup</div><ul>
+            <li><div class="t">Greetings from iNaturalist <span class="tag">recorded video</span></div><div class="s"><span class="nm">Carrie Seltzer, PhD</span><br>Head of Engagement, iNaturalist</div></li>
+            <li><div class="t">Global Biodiversity Information Facility (GBIF) <span class="tag">recorded video</span></div><div class="s"><span class="nm">Vijay Barve</span><br>Regional Support for Asia, GBIF</div></li>
+            <li><div class="t">iNaturalist Kerala Summary</div></li>
+            <li><div class="t">District Level Meetups Reporting</div></li>
+            <li><div class="t">National Moth Week</div><div class="s"><span class="nm">Pranav &amp; Navaneeth</span></div></li>
+            <li><div class="t">Invasive Species Mapping &amp; NeophyteID</div><div class="s"><span class="nm">Aleem Yoosuf N</span><br>Senior Research Fellow, KSCSTE-MBGIPS, Kozhikode</div></li>
+            <li><div class="t">City Nature Challenge</div><div class="s"><span class="nm">Ashwin A</span></div></li>
+            <li><div class="t">Open Discussion</div></li>
+          </ul></div>
+          <div class="blk lunch"><span class="tm">15:50</span> Tea break</div>
+          <div class="blk"><div class="blk-k">Evening</div><ul>
+            <li><span class="tm">16:00</span><div class="t">Open-Access Herbaria in Kerala: Digitization Workflows and Lessons from the STC Digital Herbarium</div><div class="s"><span class="nm">Dr. Joby Paul</span><br>Assistant Professor, Department of Botany, St. Thomas College (Autonomous), Thrissur</div></li>
+            <li><span class="tm">16:15</span><div class="t">Zooniverse Citizen Science Projects</div><div class="s"><span class="nm">Athul R T</span><br>Data Scientist and Developer, Astrophile</div></li>
+            <li><span class="tm">16:30</span><div class="t">Panel discussion: Biodiversity Monitoring &amp; Citizen Science</div><div class="s"><span class="nm">Moderator:</span> V. S. Syam (Astro Kerala)</div><div class="s"><span class="nm">Panellists:</span> Alen Alex P (Pathanamthitta Birders &amp; Nature Conservation Foundation) · Ashwin A (The Naturalist School) · Aleem Yoosuf N (NeophyteID · KSCSTE-MBGIPS, Kozhikode) · Manoj K (Wetland Learning Centre) · Sneha C (Wiki Loves Birds Project)</div><div class="s">Until 17:30</div></li>
+          </ul></div>
+          <div class="blk night"><div class="blk-k">20:00–22:00 · Night</div><ul>
+            <li><div class="t">Sky Watch</div><div class="s"><span class="nm">Led by Athul R T</span></div></li>
+            <li><div class="t">Herping and Night Birding</div><div class="s"><span class="nm">Led by Abhin M Sunil &amp; Subin K S</span></div></li>
+            <li><div class="s">Weather and field conditions permitting</div></li>
+          </ul></div>
+        </article>
+
+        <article class="day reveal" aria-labelledby="d2">
+          <h3 class="day-h" id="d2" style="background:var(--green-dk)">Day 2 <small>Sunday, 13 December</small></h3>
+          <div class="blk"><div class="blk-k">Morning</div><ul>
+            <li><span class="tm">08:00</span><div class="t">Campus BioBlitz</div><div class="s"><span class="nm">Led by Dr. Malik Fasil Madala and Sneha C</span><br>Record the life of the Vellanikkara campus together · until 10:00</div></li>
+            <li><span class="tm">10:00</span><div class="t">Biodiversity Register: Purpose, Process and Potential</div><div class="s"><span class="nm">Group discussion</span></div></li>
+            <li><span class="tm">10:30</span><div class="t">Wiki Commons of the Wild: Exploring India's Lesser-Known Species</div><div class="s"><span class="nm">K. Shiva Kumar</span><br>Wildlife Conservation Storyteller</div></li>
+            <li><span class="tm">10:45</span><div class="t">Wikimedia Workshop</div><div class="s"><span class="nm">Led by Sneha C and Manoj K</span><br>Until 13:00</div></li>
+          </ul></div>
+          <div class="blk lunch"><span class="tm">13:00</span> Lunch break</div>
+          <div class="blk"><div class="blk-k">Afternoon</div><ul>
+            <li><span class="tm">14:00</span><div class="t">Hackathon</div><div class="s">Orientation, idea sharing, development &amp; mentoring, team presentations</div></li>
+            <li><span class="tm">15:00</span><div class="t">Experience, Feedback and Future</div><div class="s">Closing session · until 16:00</div></li>
+          </ul></div>
+          <div class="blk" style="background:var(--paper)">
+            <div class="blk-k">Good to know</div>
+            <p style="margin:0;font-size:15px;color:var(--sub)">Bring a phone with the iNaturalist app installed, a water bottle, a torch for the night walk and comfortable shoes for the BioBlitz.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANISING INSTITUTIONS -->
+  <section class="section" id="organisers" aria-labelledby="orgs-h">
+    <div class="wrap">
+      <div class="section-head reveal"><h2 class="kicker" id="orgs-h">Organising institutions</h2></div>
+      <div class="orgs">
+        <article class="org reveal">
+          <div class="logo"><img src="../assets/organisers/sahya-digital-conservation-foundation.svg" alt="Sahya Digital Conservation Foundation logo" width="136" height="86"></div>
+          <div><h3>Sahya Digital Conservation Foundation</h3>
+            <p>A non-profit based in Thrissur promoting open data, free and open-source software and open knowledge, with work on GLAM, biodiversity and citizen science. Its projects include Map Kerala and the Kerala Biodiversity Monitoring Network.</p>
+            <a class="more" href="https://www.sahya.org.in/" target="_blank" rel="noopener">sahya.org.in</a></div>
+        </article>
+        <article class="org reveal">
+          <div class="logo"><img src="../assets/organisers/kau-college-of-forestry.png" alt="Kerala Agricultural University emblem" width="74" height="112"></div>
+          <div><h3>College of Forestry, Kerala Agricultural University</h3>
+            <p>A constituent college of Kerala Agricultural University at Vellanikkara, Thrissur, established in 1986. The college is the venue and host of BioCommons 2026.</p>
+            <a class="more" href="https://forestry.kau.in/" target="_blank" rel="noopener">forestry.kau.in</a></div>
+        </article>
+        <article class="org reveal">
+          <div class="logo"><img src="../assets/organisers/wikimedia-biodiversity-taskforce.png" alt="Wikimedia Biodiversity Taskforce dragonfly logo" width="119" height="112"></div>
+          <div><h3>Wikimedia Biodiversity Taskforce</h3>
+            <p>A Wikimedia volunteer initiative working to improve biodiversity knowledge on Wikipedia, Wikidata and Wikimedia Commons, and to connect Wikimedians with naturalists and researchers.</p>
+            <a class="more" href="https://meta.wikimedia.org/wiki/Wikimedia_Biodiversity_Taskforce" target="_blank" rel="noopener">Meta-Wiki page</a></div>
+        </article>
+        <article class="org reveal">
+          <div class="logo"><img src="../assets/inat-keralam.png" alt="iNat Keralam logo" width="136" height="74"></div>
+          <div><h3>iNaturalist Kerala Community</h3>
+            <p>The community of iNaturalist observers and identifiers in Keralam (iNat Keralam): more than 11,500 users and 250 active members.</p>
+            <a class="more" href="../meetups/">Meetups archive</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section alt" id="team" aria-labelledby="team-h">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">Organising team</p><h2 id="team-h">The people behind BioCommons 2026</h2></div>
+      <h3 style="margin:0 0 14px">Organising Committee</h3>
+      <ul class="team reveal" style="margin-bottom:38px">
+        <li><span class="av" aria-hidden="true">SC</span><div><div class="nm">Sneha C <span class="badge">Lead</span></div><div class="rl">Wiki Loves Birds · Department of Forestry, Sir Syed College, Taliparamba</div></div></li>
+        <li><span class="av" aria-hidden="true">MK</span><div><div class="nm">Manoj K</div><div class="rl">Sahya Digital Conservation Foundation</div></div></li>
+        <li><span class="av" aria-hidden="true">SV</span><div><div class="nm">Syam V S</div><div class="rl">AASTRO Kerala</div></div></li>
+        <li><span class="av" aria-hidden="true">AR</span><div><div class="nm">Athul R T</div><div class="rl">Wikimedians of Kerala &amp; OpenDataKerala</div></div></li>
+        <li><span class="av" aria-hidden="true">RC</span><div><div class="nm">Dr. Reshma C V</div><div class="rl">Department of Microbiology, Government Arts and Science College, Kozhinjampara, Palakkad</div></div></li>
+        <li><span class="av" aria-hidden="true">MF</span><div><div class="nm">Dr. Malik Fasil Madala <span class="badge">Host</span></div><div class="rl">Department of Wildlife Science, College of Forestry, KAU</div></div></li>
+        <li><span class="av" aria-hidden="true">SP</span><div><div class="nm">Siji P K</div><div class="rl">Kole Birders</div></div></li>
+        <li><span class="av" aria-hidden="true">SK</span><div><div class="nm">Subin K S</div><div class="rl">Wetland Learning Centre</div></div></li>
+        <li><span class="av" aria-hidden="true">VB</span><div><div class="nm">V C Balakrishnan</div><div class="rl">WalkWithVC</div></div></li>
+        <li><span class="av" aria-hidden="true">JN</span><div><div class="nm">Jaison Nedumpala</div><div class="rl">Panangad Grama Panchayat &amp; Vayalada BioBlitz</div></div></li>
+        <li><span class="av" aria-hidden="true">IS</span><div><div class="nm">Irvin Sebastin</div><div class="rl">Wikimedia Biodiversity Taskforce</div></div></li>
+        <li><span class="av" aria-hidden="true">AN</span><div><div class="nm">Dr. Adil Nafar</div><div class="rl">iNaturalist Keralam</div></div></li>
+      </ul>
+      <h3 style="margin:0 0 14px">iNaturalist Kerala Community Meetup 2026 · Team</h3>
+      <ul class="team reveal">
+        <li><span class="av" aria-hidden="true">MK</span><div><div class="nm">Manoj K <span class="badge">Lead</span></div></div></li>
+        <li><span class="av" aria-hidden="true">AY</span><div><div class="nm">Aleem Yoosuf N</div></div></li>
+        <li><span class="av" aria-hidden="true">GV</span><div><div class="nm">Dr. Gouthami V</div></div></li>
+        <li><span class="av" aria-hidden="true">AA</span><div><div class="nm">Ashwin A</div></div></li>
+        <li><span class="av" aria-hidden="true">N</span><div><div class="nm">Navaneeth</div></div></li>
+        <li><span class="av" aria-hidden="true">P</span><div><div class="nm">Pranav</div></div></li>
+        <li><span class="av" aria-hidden="true">TA</span><div><div class="nm">Tony Antony</div></div></li>
+        <li><span class="av" aria-hidden="true">AA</span><div><div class="nm">Alen Alex</div></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="section" id="partners" aria-labelledby="partners-h">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">Community partners</p><h2 id="partners-h">Band Together</h2>
+        <p class="lede">BioCommons 2026 is made possible together with these community partners.</p></div>
+      <ul class="partners" id="partner-grid"></ul>
+      <p style="margin-top:22px;color:var(--sub)">Want your organisation to join as a community partner? Write to <a href="mailto:biocommons26@gmail.com">biocommons26@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <!-- VENUE -->
+  <section class="section alt" id="venue" aria-labelledby="venue-h">
+    <div class="wrap grid-2 venue-grid" style="gap:34px;align-items:start">
+      <div class="reveal venue-text">
+        <p class="kicker">Venue</p>
+        <h2 id="venue-h">College of Forestry, Kerala Agricultural University</h2>
+        <p class="lede" style="font-size:18px">Kerala Agricultural University Campus, Vellanikkara, Thrissur, Kerala 680656</p>
+
+        <h3>Welcome to Kerala Agricultural University</h3>
+        <p><a href="https://en.wikipedia.org/wiki/Kerala_Agricultural_University" target="_blank" rel="noopener">Kerala Agricultural University</a> (KAU), established in 1971, is the Kerala State's principal institution for providing the human resources, skills and technology needed for the sustainable development of its agriculture. Agriculture is defined broadly here, covering all production activities based on land and water, including crop production, forestry and co-operatives. KAU works by conducting and integrating education, research and extension in these fields.</p>
+
+        <h3>College of Forestry</h3>
+        <p>A constituent college of Kerala Agricultural University, established in 1986, with a separate Faculty of Forestry formed in 2012. It offers B.Sc. (Hons.) Forestry, M.Sc. Forestry and Ph.D. programmes.</p>
+
+        <h3>How to reach</h3>
+        <p>The College of Forestry is on the Kerala Agricultural University campus at Vellanikkara, about <b>10 km from Thrissur railway station and the KSRTC bus stand</b>. In Thrissur, get off at Shakthan stand or the KSRTC stand.</p>
+        <ul class="reach">
+          <li><b>From Shakthan stand:</b> take a Palakkad or Peechi Dam bus and get off at <b>Thottapady</b> bus stop, after Mannuthy.</li>
+          <li><b>From the KSRTC stand:</b> take a Palakkad town-to-town (TT) bus and get off at Thottapady.</li>
+          <li><b>From Thottapady:</b> take an auto to the College of Forestry, in the KAU campus.</li>
+          <li>Thottapady is about <b>30 minutes</b> from the Thrissur bus stand.</li>
+          <li><b>From Palakkad:</b> many KSRTC town-to-town and private buses pass through Thottapady. Get off there and take an auto if needed.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-sm" href="https://maps.app.goo.gl/r2JAHNdfKKS81aRm6" target="_blank" rel="noopener">Open in Google Maps</a>
+          <a class="btn btn-sm btn-ghost" href="https://www.openstreetmap.org/?mlat=10.547772631134551&amp;mlon=76.27927212698617#map=17/10.54777/76.27927" target="_blank" rel="noopener">Open in OpenStreetMap</a>
+        </div>
+        <p style="font:500 13px var(--mono);color:var(--muted);margin-top:14px">GPS 10.54777, 76.27927</p>
+      </div>
+      <div class="venue-media">
+        <figure class="venue-photo reveal">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Entrance_of_Kerala_Agricultural_University_Vellanikkara_Mannuthy_Thrissur.jpg?width=1200" alt="Entrance of Kerala Agricultural University, Vellanikkara, Thrissur" loading="lazy" width="1200" height="800">
+          <figcaption>Entrance of Kerala Agricultural University, Vellanikkara · <a href="https://commons.wikimedia.org/wiki/File:Entrance_of_Kerala_Agricultural_University_Vellanikkara_Mannuthy_Thrissur.jpg" target="_blank" rel="noopener">photo on Wikimedia Commons</a></figcaption>
+        </figure>
+        <div class="map reveal" id="map" data-only="thrissur" role="region" aria-label="Map of the venue">
+          <p class="map-fallback">Map: College of Forestry, KAU, Vellanikkara, Thrissur (10.54777, 76.27927).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GET INVOLVED + CONTACT -->
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="section-head reveal"><p class="kicker">Get involved &amp; contact</p><h2 id="contact-h">Join, share, support</h2></div>
+      <div class="contact-grid">
+        <div class="card reveal"><h3>Register</h3><p>Registration is open on Make My Pass.</p><p style="margin-top:10px"><a href="https://makemypass.com/event/bio-commons-2026" target="_blank" rel="noopener">makemypass.com/event/bio-commons-2026</a></p><p style="margin-top:12px">Event page on Meta-Wiki:</p><p style="margin-top:4px"><a href="https://meta.wikimedia.org/wiki/Event:BioCommons_2026" target="_blank" rel="noopener">meta.wikimedia.org/wiki/Event:BioCommons_2026</a></p></div>
+        <div class="card reveal"><h3>Can't attend?</h3><p>Send a 3–5 minute video message for the iNaturalist Kerala community to Manoj (WhatsApp +91 94955 13874 or <a href="mailto:manoj@sahya.org.in">manoj@sahya.org.in</a>).</p></div>
+        <div class="card reveal"><h3>Enquiries &amp; collaboration</h3><p>Partnerships, sponsorship and questions:</p><p style="margin-top:10px"><a href="mailto:biocommons26@gmail.com">biocommons26@gmail.com</a></p><p style="margin-top:6px"><a href="https://www.instagram.com/biocommons/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/people/Bio-Commons/61597210774556/" target="_blank" rel="noopener">Facebook</a></p></div>
+      </div>
+      <div class="card reveal" style="margin-top:18px">
+        <h3>Coordinators</h3>
+        <p>Sneha C · <a href="mailto:sneha@sirsyedcollege.ac.in">sneha@sirsyedcollege.ac.in</a><br>Manoj Karingamadathil · <a href="mailto:manoj@sahya.org.in">manoj@sahya.org.in</a> · <a href="tel:+919495513874">+91 94955 13874</a></p>
       </div>
     </div>
   </section>
@@ -159,18 +309,21 @@
 <footer>
   <div class="wrap">
     <div class="foot-grid">
-      <div><div class="foot-brand">BioCommons</div><p style="margin:0">Observing Nature Together, Building Knowledge for All.</p></div>
-      <div><h4>Pages</h4><ul><li><a href="2026/">BioCommons 2026</a></li><li><a href="2026/#programme">Programme</a></li><li><a href="meetups/">iNaturalist meetups archive</a></li><li><a href="https://meta.wikimedia.org/wiki/Event:BioCommons_2026" target="_blank" rel="noopener">Meta-Wiki page</a></li></ul></div>
+      <div><div class="foot-brand">BioCommons 2026</div><p style="margin:0">12–13 December 2026 · College of Forestry, Kerala Agricultural University, Vellanikkara, Thrissur, Keralam, India</p></div>
+      <div><h4>Pages</h4><ul><li><a href="../">All BioCommons events</a></li><li><a href="#programme">Programme</a></li><li><a href="../meetups/">iNaturalist meetups archive</a></li><li><a href="https://meta.wikimedia.org/wiki/Event:BioCommons_2026" target="_blank" rel="noopener">Meta-Wiki page</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="mailto:biocommons26@gmail.com">biocommons26@gmail.com</a></li><li><a href="https://www.instagram.com/biocommons/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/people/Bio-Commons/61597210774556/" target="_blank" rel="noopener">Facebook</a></li><li>#BioCommons2026</li></ul></div>
     </div>
     <div class="foot-credits">
-      <p>Content licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">Creative Commons Attribution-ShareAlike 4.0</a>. Partner and organiser logos remain the property of their owners; meetup photos © their photographers.</p>
+      <p>Content licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">Creative Commons Attribution-ShareAlike 4.0</a>. Partner and organiser logos remain the property of their owners.</p>
       <p>Website built and maintained by <a href="https://meta.wikimedia.org/wiki/Wikimedia_Biodiversity_Taskforce" target="_blank" rel="noopener">Wikimedia Biodiversity Taskforce</a> and <a href="https://www.sahya.org.in/" target="_blank" rel="noopener">Sahya Digital Conservation Foundation</a>.</p>
     </div>
   </div>
 </footer>
 
-<script src="js/meetups.js"></script>
-<script src="js/main.js"></script>
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" type="button" aria-label="Close">×</button><button class="pv" type="button" aria-label="Previous">‹</button><button class="nx" type="button" aria-label="Next">›</button><figure><img src="data:," alt=""><figcaption></figcaption></figure></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="../js/partners.js"></script>
+<script src="../js/meetups.js"></script>
+<script src="../js/main.js"></script>
 </body>
 </html>
